@@ -65,3 +65,7 @@ desktop.ini
 docs/Tham gia cuộc thi/
 /playwright-report/
 /test-results/
+
+# OneDrive sync-conflict copies and generated knowledge graph
+*-WIN-01N6R77COFN*
+/graphify-out/
